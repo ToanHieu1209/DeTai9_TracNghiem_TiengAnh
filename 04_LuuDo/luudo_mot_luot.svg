@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="luudo-mot-luot-title luudo-mot-luot-desc" viewBox="0 0 920 1180" width="920" height="1180" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="luudo-mot-luot-title">Lưu đồ xử lý một lượt 10 câu hỏi</title>
+<desc id="luudo-mot-luot-desc">Vòng lặp 10 câu: hiển thị câu hỏi, kiểm tra đáp án, cộng điểm và ghi câu sai.</desc>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4B5563"/></marker><marker id="arw-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#B45309"/></marker></defs>
+<rect width="920" height="1180" fill="#FFFFFF"/>
+<polyline points="400,92 400,130" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="400,196 400,250" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="400,380 400,440" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="540,315 700,315 700,430" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="400,520 400,578" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="400,702 400,764" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="260,640 120,640 120,480 180,480" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="540,826 650,826" fill="none" stroke="#B45309" stroke-width="1.6" marker-end="url(#arw-acc)"/>
+<polyline points="400,888 400,946" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="760,857 760,1092 520,1092" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="400,1008 400,1062" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="280,1092 60,1092 60,315 260,315" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="785,506 785,560" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<rect x="409" y="387" width="19.2" height="14" fill="#FFFFFF"/>
+<text x="412" y="395" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">CÓ</text>
+<rect x="553" y="296" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="556" y="304" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="409" y="709" width="19.2" height="14" fill="#FFFFFF"/>
+<text x="412" y="717" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">CÓ</text>
+<rect x="125" y="589" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="128" y="597" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="557" y="807" width="19.2" height="14" fill="#FFFFFF"/>
+<text x="560" y="815" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#B45309">CÓ</text>
+<rect x="409" y="895" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="412" y="903" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="300" y="40" width="200" height="52" rx="26.0" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="66.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Bắt đầu lượt</text>
+<rect x="180" y="130" width="440" height="66" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="147.8" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Điểm = 0; danh sách sai = rỗng; i = 1</text><text x="400.0" y="180.2" font-size="11" font-weight="600" fill="#6B7280" text-anchor="middle" dominant-baseline="central">chọn ngẫu nhiên 10 từ</text>
+<polygon points="400.0,250 540,315.0 400.0,380 260,315.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="315.0" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">i ≤ 10?</text>
+<rect x="180" y="440" width="440" height="80" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="464.8" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Hiển thị câu i: 3 phương án đã trộn</text><text x="400.0" y="497.2" font-size="11" font-weight="600" fill="#6B7280" text-anchor="middle" dominant-baseline="central">nhập a, b hoặc c</text>
+<polygon points="400.0,578 540,640.0 400.0,702 260,640.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="623.9" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Đáp án</text><text x="400.0" y="656.1" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">hợp lệ?</text>
+<polygon points="400.0,764 540,826.0 400.0,888 260,826.0" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
+<text x="400.0" y="809.9" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Đáp án</text><text x="400.0" y="842.1" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">đúng?</text>
+<rect x="650" y="795" width="220" height="62" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="760.0" y="826.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">+1 điểm</text>
+<rect x="180" y="946" width="440" height="62" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="977.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Ghi câu i vào danh sách sai</text>
+<rect x="280" y="1062" width="240" height="60" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="400.0" y="1092.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">i = i + 1</text>
+<rect x="660" y="430" width="250" height="76" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="785.0" y="450.8" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">In điểm và</text><text x="785.0" y="485.2" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">danh sách câu sai</text>
+<rect x="685" y="560" width="200" height="52" rx="26.0" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+<text x="785.0" y="586.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Kết thúc</text>
+</svg>

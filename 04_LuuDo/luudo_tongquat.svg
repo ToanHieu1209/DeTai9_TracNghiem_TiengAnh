@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="luudo-tongquat-title luudo-tongquat-desc" viewBox="0 0 840 1080" width="840" height="1080" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="luudo-tongquat-title">Lưu đồ tổng quát chương trình</title>
+<desc id="luudo-tongquat-desc">Luồng chạy chính: khởi tạo, hiển thị menu, kiểm tra lựa chọn và thoát.</desc>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4B5563"/></marker><marker id="arw-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#B45309"/></marker></defs>
+<rect width="840" height="1080" fill="#FFFFFF"/>
+<polyline points="420,92 420,132" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,196 420,240" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,320 420,372" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,512 420,568" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,708 420,768" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,836 420,880" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="420,944 420,988" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="270,442 110,442 110,280 190,280" fill="none" stroke="#4B5563" stroke-width="1.6" marker-end="url(#arw)"/>
+<polyline points="570,638 700,638 700,1014 520,1014" fill="none" stroke="#B45309" stroke-width="1.6" marker-end="url(#arw-acc)"/>
+<rect x="431" y="519" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="434" y="527" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="431" y="715" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="434" y="723" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="115" y="343" width="39.0" height="14" fill="#FFFFFF"/>
+<text x="118" y="351" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#6B7280">KHÔNG</text>
+<rect x="617" y="643" width="19.2" height="14" fill="#FFFFFF"/>
+<text x="620" y="651" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#B45309">CÓ</text>
+<rect x="320" y="40" width="200" height="52" rx="26.0" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="66.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Bắt đầu</text>
+<rect x="190" y="132" width="460" height="64" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="164.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Khởi tạo: bật UTF-8, nạp 44 từ vựng</text>
+<rect x="190" y="240" width="460" height="80" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="262.8" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Hiển thị menu chọn chức năng</text><text x="420.0" y="297.2" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">1 - Việt→Anh | 2 - Anh→Việt | 0 - Thoát</text>
+<polygon points="420.0,372 570,442.0 420.0,512 270,442.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="425.9" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Lựa chọn</text><text x="420.0" y="458.1" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">hợp lệ (0,1,2)?</text>
+<polygon points="420.0,568 570,638.0 420.0,708 270,638.0" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
+<text x="420.0" y="621.9" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Lựa chọn</text><text x="420.0" y="654.1" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">= 0?</text>
+<rect x="190" y="768" width="460" height="68" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="784.8" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Thực hiện một lượt 10 câu hỏi</text><text x="420.0" y="819.2" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">theo chức năng đã chọn</text>
+<rect x="190" y="880" width="460" height="64" rx="8" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="912.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">In điểm và danh sách câu trả lời sai</text>
+<rect x="320" y="988" width="200" height="52" rx="26.0" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+<text x="420.0" y="1014.0" font-size="15" font-weight="600" fill="#1F2937" text-anchor="middle" dominant-baseline="central">Kết thúc</text>
+</svg>
