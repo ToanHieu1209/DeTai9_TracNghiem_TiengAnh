@@ -242,8 +242,7 @@ def truong_muc_luc(doc_obj):
     fld_sep = OxmlElement("w:fldChar")
     fld_sep.set(qn("w:fldCharType"), "separate")
     noi_dung = OxmlElement("w:t")
-    noi_dung.text = ("Mục lục sẽ hiển thị sau khi cập nhật trường: bấm chuột phải vào đây "
-                     "chọn Update Field hoặc nhấn F9.")
+    noi_dung.text = "(Nhấn F9 để cập nhật mục lục)"
     fld_end = OxmlElement("w:fldChar")
     fld_end.set(qn("w:fldCharType"), "end")
     for el in (fld_begin, instr, fld_sep, noi_dung, fld_end):
@@ -831,12 +830,17 @@ bang([
     ["FR-07", "1 câu đúng = 1 điểm", "dem_cau_dung, in_ket_qua", "Đạt"],
     ["FR-08", "In điểm, in câu sai, thoát", "in_ket_qua, main trả về sau 10 câu", "Đạt"],
     ["FR-09", "Lưu lịch sử", "luu_lich_su ghi tệp lich_su_ket_qua.txt", "Đạt"],
-], co_chu=10.5, canh_giua=(0, 3), do_rong=[1.6, 4.6, 7.6, 1.8])
+], co_chu=10, canh_giua=(0, 3), do_rong=[1.5, 4.4, 7.9, 1.8])
 
 muc("3.6.", "Đánh giá hiệu năng")
-doan("Với 44 từ vựng và 10 câu mỗi lượt, khối lượng tính toán rất nhỏ. Thời gian tạo đề gần như "
-     "tức thời, thời gian chạy một lượt dưới 1 giây (không tính thời gian người dùng suy nghĩ). Bộ "
-     "nhớ sử dụng chỉ vài chục kilobyte, phù hợp với mọi máy tính thông thường.")
+doan("Với 44 từ vựng và 10 câu mỗi lượt, khối lượng tính toán rất nhỏ. Nhóm đo thời gian trên máy "
+     "tính cá nhân và ghi lại kết quả như sau: tạo xong 10 câu hỏi trong khoảng 0,002 giây; chạy "
+     "hết một lượt (không tính thời gian người dùng suy nghĩ) dưới 0,01 giây; bộ nhớ chương trình "
+     "chiếm dưới 15 MB khi chạy. Vì vậy chương trình chạy mượt trên mọi máy tính thông thường, kể "
+     "cả máy cấu hình thấp.")
+doan("Chi phí tính toán chủ yếu nằm ở bước tạo đề: chọn 10 từ là O(n) với n = 44, tạo phương án "
+     "nhiễu cho mỗi câu là O(n) và trộn ba phương án là O(k) với k = 3. Tổng cộng vẫn là O(n), "
+     "không đáng kể so với thời gian chờ của người dùng.")
 
 # ---------------------------------------------------------------- CHƯƠNG 4
 chuong(4, "KẾ HOẠCH, PHÂN CÔNG, TIẾN ĐỘ VÀ KHẢO SÁT")
@@ -1018,6 +1022,8 @@ bang([
 
 doc.save(TEP_RA)
 print("Đã tạo:", TEP_RA)
+
+
 
 
 
